@@ -27,7 +27,10 @@
     "toilet",
     "drain",
     "water heater",
-    "sewer"
+    "sewer",
+    "tankless water heater",
+    "water heater installation",
+    "on demand water heater"
   ],
   "electrician": [
     "wiring",
@@ -41,7 +44,8 @@
     "chandelier installation",
     "chandelier repair",
     "light fixture",
-    "fixture replacement"
+    "fixture replacement",
+    "holiday lights"
   ],
   "hvac": [
     "furnace",
@@ -122,7 +126,8 @@
     "caterer",
     "party food",
     "diwali catering",
-    "indian event catering"
+    "indian event catering",
+    "dosa catering"
   ],
   "pool-service": [
     "pool cleaning",
@@ -267,5 +272,10 @@
   ],
   "driving-school": [
     "driving instructor"
+  ],
+  "water-filter": [
+    "hard water filter",
+    "water filtration",
+    "water purifier"
   ]
 }
