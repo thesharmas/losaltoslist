@@ -205,7 +205,9 @@
     "auto repair"
   ],
   "dance-school": [
-    "odissi"
+    "odissi",
+    "dance classes",
+    "dance lessons"
   ],
   "accountant": [
     "tax accountant",
@@ -277,5 +279,8 @@
     "hard water filter",
     "water filtration",
     "water purifier"
+  ],
+  "home-alarm-system": [
+    "security"
   ]
 }
