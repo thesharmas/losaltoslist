@@ -85,6 +85,29 @@
     "mention_count": 1
   },
   {
+    "id": "divyang-shah",
+    "category": "accountant",
+    "categories": [
+      "accountant"
+    ],
+    "name": "Divyang Shah",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Divyang Shah —I will look up his phone number for youb",
+        "date": "2026-11-20",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
+    "mention_count": 1
+  },
+  {
     "id": "sanjiv-cpa",
     "category": "accountant",
     "categories": [
@@ -611,6 +634,29 @@
     ],
     "first_seen": "2026-03-25",
     "last_seen": "2026-03-25",
+    "mention_count": 1
+  },
+  {
+    "id": "sears",
+    "category": "appliance repair",
+    "categories": [
+      "appliance repair"
+    ],
+    "name": "Sears",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "I have had good experiences with Sears",
+        "date": "2026-11-28",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-11-28",
     "mention_count": 1
   },
   {
@@ -1356,6 +1402,31 @@
     ],
     "first_seen": "2026-09-06",
     "last_seen": "2026-09-06",
+    "mention_count": 1
+  },
+  {
+    "id": "dodong-cabinets",
+    "category": "cabinet maker",
+    "categories": [
+      "cabinet maker"
+    ],
+    "name": "Dodong Cabinets",
+    "contact": {
+      "phones": [
+        "(925) 336-5536"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Dodong Cabinets +1 (925) 336-5536",
+        "date": "2026-12-06",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
     "mention_count": 1
   },
   {
@@ -3456,6 +3527,42 @@
     "mention_count": 2
   },
   {
+    "id": "helper-genie",
+    "category": "cleaner",
+    "categories": [
+      "cleaner",
+      "cook"
+    ],
+    "name": "Helper Genie",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.helpergenie.com/"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Not a individual reco but I know some folks have had good experience with https://www.helpergenie.com/",
+        "date": "2026-08-19",
+        "type": "contact"
+      },
+      {
+        "quote": "highly recommend, my friend started it and they have vetted helpers",
+        "date": "2026-08-19",
+        "type": "review"
+      },
+      {
+        "quote": "https://www.helpergenie.com/ \n\nHelper Genie is also a great resource for local Indian help including cooks.",
+        "date": "2026-12-02",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-08-19",
+    "last_seen": "2026-12-02",
+    "mention_count": 3
+  },
+  {
     "id": "minerva",
     "category": "cleaner",
     "categories": [
@@ -3526,36 +3633,6 @@
     "first_seen": "2026-07-13",
     "last_seen": "2026-07-13",
     "mention_count": 3
-  },
-  {
-    "id": "helper-genie",
-    "category": "cleaner",
-    "categories": [
-      "cleaner"
-    ],
-    "name": "Helper Genie",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": [
-        "https://www.helpergenie.com/"
-      ]
-    },
-    "mentions": [
-      {
-        "quote": "Not a individual reco but I know some folks have had good experience with https://www.helpergenie.com/",
-        "date": "2026-08-19",
-        "type": "contact"
-      },
-      {
-        "quote": "highly recommend, my friend started it and they have vetted helpers",
-        "date": "2026-08-19",
-        "type": "review"
-      }
-    ],
-    "first_seen": "2026-08-19",
-    "last_seen": "2026-08-19",
-    "mention_count": 2
   },
   {
     "id": "lucila-hernandez",
@@ -4416,6 +4493,36 @@
     ],
     "first_seen": "2026-04-25",
     "last_seen": "2026-04-25",
+    "mention_count": 2
+  },
+  {
+    "id": "josue-cabinet-contractor",
+    "category": "contractor",
+    "categories": [
+      "contractor"
+    ],
+    "name": "Josue Cabinet Contractor",
+    "contact": {
+      "phones": [
+        "(408) 775-2050"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Josue Cabinet Contractor (+1 (408) 775-2050)",
+        "date": "2026-11-23",
+        "type": "contact"
+      },
+      {
+        "quote": "Josue is great in customer Cabinets and efficient. He has done closets for me in the past.",
+        "date": "2026-11-23",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
     "mention_count": 2
   },
   {
@@ -5326,6 +5433,98 @@
     "mention_count": 3
   },
   {
+    "id": "frances",
+    "category": "cook",
+    "categories": [
+      "cook"
+    ],
+    "name": "Frances",
+    "contact": {
+      "phones": [
+        "(650) 990-4082"
+      ],
+      "emails": [],
+      "websites": [
+        "https://www.meetfrances.com/chefs/6U3UWC?utm_source=sonal&utm_medium=whatsapp&utm_campaign=sonal_referral"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "We’ve been using Frances for meals at home and have really enjoyed it. We’ve worked with Chef Nick (linked below), who’s been great and really flexible.",
+        "date": "2026-12-02",
+        "type": "review"
+      },
+      {
+        "quote": "https://www.meetfrances.com/chefs/6U3UWC?utm_source=sonal&utm_medium=whatsapp&utm_campaign=sonal_referral",
+        "date": "2026-12-02",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mention_count": 2
+  },
+  {
+    "id": "niharika",
+    "category": "cook",
+    "categories": [
+      "cook"
+    ],
+    "name": "Niharika",
+    "contact": {
+      "phones": [
+        "(321) 345-7798"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Niharika (+1 (321) 345-7798)",
+        "date": "2026-12-02",
+        "type": "contact"
+      },
+      {
+        "quote": "Niharika helps out with cooking for a friend - you can check if she can come to Los Altos.",
+        "date": "2026-12-02",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mention_count": 2
+  },
+  {
+    "id": "satnam",
+    "category": "cook",
+    "categories": [
+      "cook"
+    ],
+    "name": "Satnam",
+    "contact": {
+      "phones": [
+        "(408) 830-6831"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Satnam (+1 (408) 830-6831)",
+        "date": "2026-12-02",
+        "type": "contact"
+      },
+      {
+        "quote": "Satnam has been cooking for us for many years - drives, is punctual, efficient but only cooks veg food.",
+        "date": "2026-12-02",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mention_count": 2
+  },
+  {
     "id": "geetha-ben",
     "category": "cook",
     "categories": [
@@ -5399,6 +5598,160 @@
     "mention_count": 1
   },
   {
+    "id": "abhilasha-c-dance-buddy",
+    "category": "dance classes",
+    "categories": [
+      "dance classes"
+    ],
+    "name": "Abhilasha c Dance buddy",
+    "contact": {
+      "phones": [
+        "(650) 460-4007"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Abhilasha c Dance buddy (+1 (650) 460-4007)",
+        "date": "2026-12-06",
+        "type": "contact"
+      },
+      {
+        "quote": "Contact: Abhilasha c Dance buddy (+1 (650) 460-4007)",
+        "date": "2026-12-06",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mention_count": 2
+  },
+  {
+    "id": "dance-identity",
+    "category": "dance classes",
+    "categories": [
+      "dance classes"
+    ],
+    "name": "Dance identity",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://danceidentity.com"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Dance identity is a good option. My daughter started learning Bollywood dancing with the director there, Shaira Bhan and she’s extremely good with kids",
+        "date": "2026-12-04",
+        "type": "review"
+      },
+      {
+        "quote": "https://danceidentity.com",
+        "date": "2026-12-04",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mention_count": 2
+  },
+  {
+    "id": "abhilasha",
+    "category": "dance classes",
+    "categories": [
+      "dance classes"
+    ],
+    "name": "Abhilasha",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "My friend Abhilasha is starting Bollywood / semi classical dance sessions for kids near Almond school. Feel free to contact her.",
+        "date": "2026-12-06",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mention_count": 1
+  },
+  {
+    "id": "afterschool-bollywood-dance",
+    "category": "dance classes",
+    "categories": [
+      "dance classes"
+    ],
+    "name": "Afterschool Bollywood Dance",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "I run Afterschool Bollywood Dance, Zumba, and Yoga classes for kids at various schools. DM me if you'd like to explore bringing it to your child’s school!",
+        "date": "2026-12-05",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "mention_count": 1
+  },
+  {
+    "id": "mona-khan-dance-company",
+    "category": "dance classes",
+    "categories": [
+      "dance classes"
+    ],
+    "name": "Mona khan dance company",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Mona khan dance company has classes for kids at their Cupertino location that my kid has liked going to from around 5 yo",
+        "date": "2026-12-04",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mention_count": 1
+  },
+  {
+    "id": "unnamed-3383295770",
+    "category": "dance classes",
+    "categories": [
+      "dance classes"
+    ],
+    "name": null,
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.westvalleydanceco.com/wp-content/uploads/2026/12/MV-2026-27-12.2.pdf"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "https://www.westvalleydanceco.com/wp-content/uploads/2026/12/MV-2026-27-12.2.pdf has Bollywood classes on Saturday for little ones",
+        "date": "2026-12-05",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "mention_count": 1
+  },
+  {
     "id": "kanchana-venkat",
     "category": "dance instructor",
     "categories": [
@@ -5447,6 +5800,31 @@
     "mention_count": 1
   },
   {
+    "id": "zia",
+    "category": "dance instructor",
+    "categories": [
+      "dance instructor"
+    ],
+    "name": "Zia",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.instagram.com/mastaniu786"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "@70240482369601 is our resident expert. We also tried Zia https://www.instagram.com/mastaniu786 for a school event and it was fun.",
+        "date": "2026-12-03",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mention_count": 1
+  },
+  {
     "id": "antara",
     "category": "dance school",
     "categories": [
@@ -5491,6 +5869,36 @@
     "first_seen": "2026-02-24",
     "last_seen": "2026-02-24",
     "mention_count": 1
+  },
+  {
+    "id": "jason-amaral",
+    "category": "decorator",
+    "categories": [
+      "decorator"
+    ],
+    "name": "Jason Amaral",
+    "contact": {
+      "phones": [
+        "(408) 209-9007"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Jason Amaral (+1 (408) 209-9007)",
+        "date": "2026-11-19",
+        "type": "contact"
+      },
+      {
+        "quote": "He is very reasonable and dependable - has done a great job with Christmas lights for multiple folks I know.",
+        "date": "2026-11-19",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-19",
+    "last_seen": "2026-11-19",
+    "mention_count": 2
   },
   {
     "id": "dr-joseph-kim",
@@ -5838,6 +6246,36 @@
     "mention_count": 3
   },
   {
+    "id": "dj-parvez-sfo",
+    "category": "dj",
+    "categories": [
+      "dj"
+    ],
+    "name": "DJ PARVEZ Sfo",
+    "contact": {
+      "phones": [
+        "(360) 421-7362"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Parvez Mulla (+1 (360) 421-7362)",
+        "date": "2026-08-03",
+        "type": "contact"
+      },
+      {
+        "quote": "Contact: DJ PARVEZ Sfo (Friendsgiving Dj) (+1 (360) 421-7362)",
+        "date": "2026-11-16",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-08-03",
+    "last_seen": "2026-11-16",
+    "mention_count": 2
+  },
+  {
     "id": "dj-rohan",
     "category": "dj",
     "categories": [
@@ -5886,28 +6324,28 @@
     "mention_count": 1
   },
   {
-    "id": "parvez-mulla",
+    "id": "nitin-shah-music",
     "category": "dj",
     "categories": [
       "dj"
     ],
-    "name": "Parvez Mulla",
+    "name": "Nitin Shah Music",
     "contact": {
       "phones": [
-        "(360) 421-7362"
+        "(408) 712-2702"
       ],
       "emails": [],
       "websites": []
     },
     "mentions": [
       {
-        "quote": "Contact: Parvez Mulla (+1 (360) 421-7362)",
-        "date": "2026-08-03",
+        "quote": "Contact: Nitin Shah Music (+1 (408) 712-2702)",
+        "date": "2026-11-16",
         "type": "contact"
       }
     ],
-    "first_seen": "2026-08-03",
-    "last_seen": "2026-08-03",
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-11-16",
     "mention_count": 1
   },
   {
@@ -6357,6 +6795,29 @@
     "mention_count": 1
   },
   {
+    "id": "dr-priyanka-kallem",
+    "category": "doctor",
+    "categories": [
+      "doctor"
+    ],
+    "name": "Dr Priyanka Kallem",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Dr Priyanka Kallem",
+        "date": "2026-11-23",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "mention_count": 1
+  },
+  {
     "id": "dr-shoba-tandon",
     "category": "doctor",
     "categories": [
@@ -6617,6 +7078,31 @@
     ],
     "first_seen": "2026-09-05",
     "last_seen": "2026-09-05",
+    "mention_count": 1
+  },
+  {
+    "id": "raven-acupuncture-clinic",
+    "category": "doctor",
+    "categories": [
+      "doctor"
+    ],
+    "name": "Raven Acupuncture Clinic",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.ravenacuclinic.com/about.html"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "https://www.ravenacuclinic.com/about.html",
+        "date": "2026-12-01",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
     "mention_count": 1
   },
   {
@@ -7289,11 +7775,61 @@
         "quote": "Call Fabian at +1 (408) 991-3729",
         "date": "2026-07-12",
         "type": "contact"
+      },
+      {
+        "quote": "A friend of mine got some electrical work done with him, was recommended here and was great to work with",
+        "date": "2026-11-19",
+        "type": "contact"
+      },
+      {
+        "quote": "Fabian is great and a bit more expensive. Mel is a bit more reasonable and equally good. I’d take multiple quotes.",
+        "date": "2026-11-19",
+        "type": "review"
+      },
+      {
+        "quote": "I recommended Fabian initially. He’s solid and does tasteful work. Mostly because he’s even more particular about alignment and symmetry than I am (if that was possible 🤦🏻‍♀️). And I trust him around my home now.",
+        "date": "2026-11-19",
+        "type": "review"
       }
     ],
     "first_seen": "2026-03-17",
-    "last_seen": "2026-07-12",
-    "mention_count": 2
+    "last_seen": "2026-11-19",
+    "mention_count": 5
+  },
+  {
+    "id": "mel-electrician",
+    "category": "electrician",
+    "categories": [
+      "electrician"
+    ],
+    "name": "Mel Electrician",
+    "contact": {
+      "phones": [
+        "(408) 204-4419"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Mel Electrician (+1 (408) 204-4419)",
+        "date": "2026-07-10",
+        "type": "contact"
+      },
+      {
+        "quote": "Contact: Mel Electrician (+1 (408) 204-4419)",
+        "date": "2026-10-21",
+        "type": "contact"
+      },
+      {
+        "quote": "Here",
+        "date": "2026-11-19",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-07-10",
+    "last_seen": "2026-11-19",
+    "mention_count": 3
   },
   {
     "id": "fernando",
@@ -7324,36 +7860,6 @@
     ],
     "first_seen": "2026-09-03",
     "last_seen": "2026-10-20",
-    "mention_count": 2
-  },
-  {
-    "id": "mel-electrician",
-    "category": "electrician",
-    "categories": [
-      "electrician"
-    ],
-    "name": "Mel Electrician",
-    "contact": {
-      "phones": [
-        "(408) 204-4419"
-      ],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "Contact: Mel Electrician (+1 (408) 204-4419)",
-        "date": "2026-07-10",
-        "type": "contact"
-      },
-      {
-        "quote": "Contact: Mel Electrician (+1 (408) 204-4419)",
-        "date": "2026-10-21",
-        "type": "contact"
-      }
-    ],
-    "first_seen": "2026-07-10",
-    "last_seen": "2026-10-21",
     "mention_count": 2
   },
   {
@@ -7647,6 +8153,52 @@
     "mention_count": 1
   },
   {
+    "id": "quarter-note",
+    "category": "event organizer",
+    "categories": [
+      "event organizer"
+    ],
+    "name": "quarter note",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "My peers usually perform at Sound Union (Redwood City) and quarter note (Sunnyvale).",
+        "date": "2026-11-21",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-21",
+    "last_seen": "2026-11-21",
+    "mention_count": 1
+  },
+  {
+    "id": "sound-union",
+    "category": "event organizer",
+    "categories": [
+      "event organizer"
+    ],
+    "name": "Sound Union",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "My peers usually perform at Sound Union (Redwood City) and quarter note (Sunnyvale).",
+        "date": "2026-11-21",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-21",
+    "last_seen": "2026-11-21",
+    "mention_count": 1
+  },
+  {
     "id": "pallavi",
     "category": "event planner",
     "categories": [
@@ -7780,6 +8332,31 @@
     ],
     "first_seen": "2026-09-21",
     "last_seen": "2026-09-21",
+    "mention_count": 1
+  },
+  {
+    "id": "t",
+    "category": "event staffing",
+    "categories": [
+      "event staffing"
+    ],
+    "name": "T",
+    "contact": {
+      "phones": [
+        "(408) 460-1349"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "My daughter \u001cT\u001d does server/helper jobs at parties and events, has over two years experience, 23 years old.",
+        "date": "2026-11-26",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-26",
+    "last_seen": "2026-11-26",
     "mention_count": 1
   },
   {
@@ -8005,6 +8582,61 @@
     "mention_count": 1
   },
   {
+    "id": "title-boxing-mountain-view",
+    "category": "fitness",
+    "categories": [
+      "fitness"
+    ],
+    "name": "Title Boxing Mountain View",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.titleboxingclub.com/location/mountain-view-ca?utm_source=google&utm_medium=organic&utm_campaign=gmb-website&utm_content=website_button"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "I’ve been going there since 2020 and love it!",
+        "date": "2026-11-23",
+        "type": "review"
+      },
+      {
+        "quote": "https://www.titleboxingclub.com/location/mountain-view-ca?utm_source=google&utm_medium=organic&utm_campaign=gmb-website&utm_content=website_button",
+        "date": "2026-11-23",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "mention_count": 2
+  },
+  {
+    "id": "strong-shift-coaching",
+    "category": "fitness",
+    "categories": [
+      "fitness"
+    ],
+    "name": "Strong Shift Coaching",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://strongshiftcoaching.com/"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Hi all, my friend (Varsha - former data scientist at Meta) has been on a fitness journey for a while training both herself and other women. I have personally seen her transformation. She recently launched a virtual training program , sharing here to spread the word - https://strongshiftcoaching.com/",
+        "date": "2026-11-22",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-22",
+    "last_seen": "2026-11-22",
+    "mention_count": 1
+  },
+  {
     "id": "cal-wood",
     "category": "flooring",
     "categories": [
@@ -8045,7 +8677,7 @@
     },
     "mentions": [
       {
-        "quote": "I have purchased multiple times from Karen at kdwoodscompany.com",
+        "quote": "I have purchased multiple times from a neighbor at kdwoodscompany.com",
         "date": "2026-01-05",
         "type": "contact"
       }
@@ -8652,6 +9284,31 @@
     "mention_count": 1
   },
   {
+    "id": "sandoval-gutters",
+    "category": "gutter cleaning",
+    "categories": [
+      "gutter cleaning"
+    ],
+    "name": "Sandoval gutters",
+    "contact": {
+      "phones": [
+        "(510) 415-4304"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Sandoval gutters 510-415-4304 is a good resource for gutter cleaning and replacement. Experienced, and reasonable pricing.",
+        "date": "2026-11-21",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-21",
+    "last_seen": "2026-11-21",
+    "mention_count": 1
+  },
+  {
     "id": "maggies",
     "category": "hair stylist",
     "categories": [
@@ -8754,6 +9411,36 @@
     "first_seen": "2026-06-11",
     "last_seen": "2026-06-11",
     "mention_count": 1
+  },
+  {
+    "id": "isidro-handy-man",
+    "category": "handyman",
+    "categories": [
+      "handyman"
+    ],
+    "name": "Isidro Handy Man",
+    "contact": {
+      "phones": [
+        "(408) 824-3585"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Isidro Handy Man (+1 (408) 824-3585)",
+        "date": "2026-11-17",
+        "type": "contact"
+      },
+      {
+        "quote": "We have had him couple of times he is good.",
+        "date": "2026-11-17",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-17",
+    "last_seen": "2026-11-17",
+    "mention_count": 2
   },
   {
     "id": "javier",
@@ -8954,7 +9641,8 @@
     "id": "adt",
     "category": "home alarm system",
     "categories": [
-      "home alarm system"
+      "home alarm system",
+      "security system"
     ],
     "name": "ADT",
     "contact": {
@@ -8972,17 +9660,23 @@
         "quote": "ADT has the best network worldwide for that.",
         "date": "2026-04-24",
         "type": "review"
+      },
+      {
+        "quote": "We went with ADT. It’s the best and most affordable option if you’d like monitoring.",
+        "date": "2026-11-26",
+        "type": "review"
       }
     ],
     "first_seen": "2026-04-24",
-    "last_seen": "2026-04-24",
-    "mention_count": 2
+    "last_seen": "2026-11-26",
+    "mention_count": 3
   },
   {
     "id": "simplisafe",
     "category": "home alarm system",
     "categories": [
-      "home alarm system"
+      "home alarm system",
+      "security system"
     ],
     "name": "Simplisafe",
     "contact": {
@@ -8995,11 +9689,16 @@
         "quote": "We love Simplisafe",
         "date": "2026-04-24",
         "type": "review"
+      },
+      {
+        "quote": "We use SimpliSafe.",
+        "date": "2026-11-26",
+        "type": "contact"
       }
     ],
     "first_seen": "2026-04-24",
-    "last_seen": "2026-04-24",
-    "mention_count": 1
+    "last_seen": "2026-11-26",
+    "mention_count": 2
   },
   {
     "id": "backyard-nourish",
@@ -9198,39 +9897,6 @@
     "mention_count": 4
   },
   {
-    "id": "irbis",
-    "category": "hvac",
-    "categories": [
-      "hvac"
-    ],
-    "name": "IRBIS",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "They did a good job. I liked their attention to detail and their customer support team that responds within 24 hours. They were not the cheapest but they provided the best warranty and the customer support made me more inclined to go with them.",
-        "date": "2026-03-17",
-        "type": "review"
-      },
-      {
-        "quote": "IRBIS also followed through on the rebate process promptly and I didn’t have to follow up repeatedly.",
-        "date": "2026-03-17",
-        "type": "review"
-      },
-      {
-        "quote": "Highly recommend Irbis",
-        "date": "2026-06-01",
-        "type": "contact"
-      }
-    ],
-    "first_seen": "2026-03-17",
-    "last_seen": "2026-06-01",
-    "mention_count": 3
-  },
-  {
     "id": "irbis-hvac",
     "category": "hvac",
     "categories": [
@@ -9261,10 +9927,48 @@
         "quote": "timsurinsuk@irbishvac.com",
         "date": "2026-03-17",
         "type": "contact"
+      },
+      {
+        "quote": "Irbis HVAC also does water heaters.",
+        "date": "2026-11-20",
+        "type": "contact"
       }
     ],
     "first_seen": "2026-03-17",
-    "last_seen": "2026-03-17",
+    "last_seen": "2026-11-20",
+    "mention_count": 4
+  },
+  {
+    "id": "irbis",
+    "category": "hvac",
+    "categories": [
+      "hvac"
+    ],
+    "name": "IRBIS",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "They did a good job. I liked their attention to detail and their customer support team that responds within 24 hours. They were not the cheapest but they provided the best warranty and the customer support made me more inclined to go with them.",
+        "date": "2026-03-17",
+        "type": "review"
+      },
+      {
+        "quote": "IRBIS also followed through on the rebate process promptly and I didn’t have to follow up repeatedly.",
+        "date": "2026-03-17",
+        "type": "review"
+      },
+      {
+        "quote": "Highly recommend Irbis",
+        "date": "2026-06-01",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-03-17",
+    "last_seen": "2026-06-01",
     "mention_count": 3
   },
   {
@@ -9751,6 +10455,31 @@
     "mention_count": 1
   },
   {
+    "id": "havenly",
+    "category": "interior design",
+    "categories": [
+      "interior design"
+    ],
+    "name": "Havenly",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://havenly.com/?srsltid=AYCX9vJWL2DlsEjY1QH8CgpFhyRTv2_TzqZDM7mSy3v_X_M9tgfXJR-7"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Try Havenly - we did my daughter's redesign through them only - it was pretty smooth - we also ordered some of the furniture per their recomendation",
+        "date": "2026-11-17",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-17",
+    "last_seen": "2026-11-17",
+    "mention_count": 1
+  },
+  {
     "id": "nicole",
     "category": "interior design",
     "categories": [
@@ -9824,31 +10553,6 @@
     ],
     "first_seen": "2026-02-25",
     "last_seen": "2026-02-25",
-    "mention_count": 1
-  },
-  {
-    "id": "vidhya",
-    "category": "interior design",
-    "categories": [
-      "interior design"
-    ],
-    "name": "Vidhya",
-    "contact": {
-      "phones": [
-        "(650) 248-9125"
-      ],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "Vidhya , her number is +1 (650) 248-9125. I took her help in small projects",
-        "date": "2026-04-28",
-        "type": "contact"
-      }
-    ],
-    "first_seen": "2026-04-28",
-    "last_seen": "2026-04-28",
     "mention_count": 1
   },
   {
@@ -10033,6 +10737,44 @@
     ],
     "first_seen": "2026-06-18",
     "last_seen": "2026-06-18",
+    "mention_count": 3
+  },
+  {
+    "id": "vidya-vistara-designs",
+    "category": "landscaper",
+    "categories": [
+      "landscaper",
+      "interior design"
+    ],
+    "name": "Vidya (Vistara Designs)",
+    "contact": {
+      "phones": [
+        "(650) 248-9125"
+      ],
+      "emails": [],
+      "websites": [
+        "https://www.instagram.com/vistaradesigner"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Vidhya , her number is +1 (650) 248-9125. I took her help in small projects",
+        "date": "2026-04-28",
+        "type": "contact"
+      },
+      {
+        "quote": "Vidya (Vistara Designs) did a beautiful plan for our garden in time for fall planting before the rains came. She is creative, thoughtful and works with what you like and want. Because she is local, she understands the plants that do well here in our soil and climate.",
+        "date": "2026-11-17",
+        "type": "review"
+      },
+      {
+        "quote": "She did some parts of my new home too so totally recommend her. She is easy to work with.",
+        "date": "2026-11-17",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-04-28",
+    "last_seen": "2026-11-17",
     "mention_count": 3
   },
   {
@@ -10666,6 +11408,33 @@
     "mention_count": 1
   },
   {
+    "id": "unnamed-3860486808",
+    "category": "life coaching",
+    "categories": [
+      "life coaching"
+    ],
+    "name": null,
+    "contact": {
+      "phones": [],
+      "emails": [
+        "ruchirasood@gmail.com"
+      ],
+      "websites": [
+        "gmail.com"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Love this a neighbor ❤️",
+        "date": "2026-12-06",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mention_count": 1
+  },
+  {
     "id": "raul-mendoza",
     "category": "marble/quartz fabricator",
     "categories": [
@@ -11003,6 +11772,41 @@
     "mention_count": 1
   },
   {
+    "id": "lugg",
+    "category": "mover",
+    "categories": [
+      "mover"
+    ],
+    "name": "Lugg",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "Lugg.com"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Lugg.com",
+        "date": "2026-12-03",
+        "type": "contact"
+      },
+      {
+        "quote": "Lugg.com",
+        "date": "2026-12-03",
+        "type": "contact"
+      },
+      {
+        "quote": "Be careful - LUGG movers ruined my newly finished teak hardwood by dragging furniture instead of lifting ( I had a team of four ordered to do the move)",
+        "date": "2026-12-03",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mention_count": 3
+  },
+  {
     "id": "maggie",
     "category": "mover",
     "categories": [
@@ -11153,6 +11957,66 @@
     "mention_count": 1
   },
   {
+    "id": "palo-alto-school-of-rock",
+    "category": "music lessons",
+    "categories": [
+      "music lessons",
+      "tutoring"
+    ],
+    "name": "Palo Alto School of Rock",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Griffin at Palo Alto School of Rock seemed great with kids and adults. I had a great experience with Griffin as my rock band instructor.",
+        "date": "2026-11-28",
+        "type": "review"
+      },
+      {
+        "quote": "Griffin at Palo Alto School of Rock seemed great with kids and adults. I had a great experience with Griffin as my rock band instructor.",
+        "date": "2026-12-06",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-12-06",
+    "mention_count": 2
+  },
+  {
+    "id": "palo-alto-school-of-rock-2",
+    "category": "music lessons",
+    "categories": [
+      "music lessons",
+      "tutoring"
+    ],
+    "name": "Palo Alto School of Rock",
+    "contact": {
+      "phones": [
+        "(408) 890-0366"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "We recently started working with him. We do a 30 mins weekly session but my 7 year old waits for his session the entire week.",
+        "date": "2026-11-28",
+        "type": "contact"
+      },
+      {
+        "quote": "Thank you. I have reached out. Does he work at Palo Alto School of Rock as well? I did find a drums teacher “Sean” there.",
+        "date": "2026-12-06",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-12-06",
+    "mention_count": 2
+  },
+  {
     "id": "iskcon-silicon-valley",
     "category": "music lessons",
     "categories": [
@@ -11179,7 +12043,8 @@
     "id": "csma",
     "category": "music teacher",
     "categories": [
-      "music teacher"
+      "music teacher",
+      "tutoring"
     ],
     "name": "CSMA",
     "contact": {
@@ -11199,11 +12064,21 @@
         "quote": "You have to go through CSMA - that's where he teaches.",
         "date": "2026-01-07",
         "type": "contact"
+      },
+      {
+        "quote": "CSMA teachers are very well vetted too, and their “distinguished faculty” are the best.",
+        "date": "2026-11-28",
+        "type": "contact"
+      },
+      {
+        "quote": "Our younger one has been taking private piano lessons at CSMA for several years and loves his teacher - Theresa Ronan.",
+        "date": "2026-11-28",
+        "type": "review"
       }
     ],
     "first_seen": "2026-01-07",
-    "last_seen": "2026-01-07",
-    "mention_count": 2
+    "last_seen": "2026-11-28",
+    "mention_count": 4
   },
   {
     "id": "school-of-rock",
@@ -11351,6 +12226,71 @@
     "first_seen": "2026-11-06",
     "last_seen": "2026-11-06",
     "mention_count": 1
+  },
+  {
+    "id": "lily-s-dreamy",
+    "category": "nail salon",
+    "categories": [
+      "nail salon"
+    ],
+    "name": "Lily's Dreamy",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "A wonderful young lady bought Fabulous Nails and now it’s Lily’s Dreamy. Absolutely amazing place to have your nails done $70 for a manicure and pedicure! Go there —I did and it was cosy and relaxing.",
+        "date": "2026-11-18",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "mention_count": 1
+  },
+  {
+    "id": "chris-klein",
+    "category": "nanny",
+    "categories": [
+      "nanny",
+      "pet sitting",
+      "vet"
+    ],
+    "name": "Chris Klein",
+    "contact": {
+      "phones": [
+        "(408) 806-7845"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Chris Klein (+1 (408) 806-7845)",
+        "date": "2026-09-08",
+        "type": "contact"
+      },
+      {
+        "quote": "Contact: Chris Klein (+1 (408) 806-7845)",
+        "date": "2026-10-02",
+        "type": "contact"
+      },
+      {
+        "quote": "Contact: Chris Klein (+1 (408) 806-7845)",
+        "date": "2026-11-16",
+        "type": "contact"
+      },
+      {
+        "quote": "Chris Klein",
+        "date": "2026-11-16",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-09-08",
+    "last_seen": "2026-11-16",
+    "mention_count": 4
   },
   {
     "id": "leticia",
@@ -11511,6 +12451,36 @@
     "mention_count": 2
   },
   {
+    "id": "parneet",
+    "category": "nanny",
+    "categories": [
+      "nanny"
+    ],
+    "name": "Parneet",
+    "contact": {
+      "phones": [
+        "(650) 526-8375"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Parneet - 6505268375",
+        "date": "2026-08-05",
+        "type": "contact"
+      },
+      {
+        "quote": "If anyone needs any cooking or babysitting help during the Christmas/New Year holidays, my cook Parneet is available",
+        "date": "2026-11-30",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-08-05",
+    "last_seen": "2026-11-30",
+    "mention_count": 2
+  },
+  {
     "id": "sunita-lamichhane",
     "category": "nanny",
     "categories": [
@@ -11661,29 +12631,6 @@
     ],
     "first_seen": "2026-06-24",
     "last_seen": "2026-06-24",
-    "mention_count": 1
-  },
-  {
-    "id": "parneet",
-    "category": "nanny",
-    "categories": [
-      "nanny"
-    ],
-    "name": "Parneet",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "Parneet - 6505268375",
-        "date": "2026-08-05",
-        "type": "contact"
-      }
-    ],
-    "first_seen": "2026-08-05",
-    "last_seen": "2026-08-05",
     "mention_count": 1
   },
   {
@@ -12888,6 +13835,41 @@
     "mention_count": 1
   },
   {
+    "id": "felipe-cassillas",
+    "category": "pest control",
+    "categories": [
+      "pest control"
+    ],
+    "name": "Felipe Cassillas",
+    "contact": {
+      "phones": [
+        "(669) 204-6532"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "He is excellent, punctual and does a good job.",
+        "date": "2026-08-17",
+        "type": "review"
+      },
+      {
+        "quote": "Contact: Felipe Cassillas (+1 (669) 204-6532)",
+        "date": "2026-08-17",
+        "type": "contact"
+      },
+      {
+        "quote": "Contact: Felipe Cassillas (+1 (669) 204-6532)",
+        "date": "2026-11-16",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-08-17",
+    "last_seen": "2026-11-16",
+    "mention_count": 3
+  },
+  {
     "id": "palo-alto-animal-services",
     "category": "pest control",
     "categories": [
@@ -12950,36 +13932,6 @@
     ],
     "first_seen": "2026-10-06",
     "last_seen": "2026-10-06",
-    "mention_count": 2
-  },
-  {
-    "id": "felipe-cassillas",
-    "category": "pest control",
-    "categories": [
-      "pest control"
-    ],
-    "name": "Felipe Cassillas",
-    "contact": {
-      "phones": [
-        "(669) 204-6532"
-      ],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "He is excellent, punctual and does a good job.",
-        "date": "2026-08-17",
-        "type": "review"
-      },
-      {
-        "quote": "Contact: Felipe Cassillas (+1 (669) 204-6532)",
-        "date": "2026-08-17",
-        "type": "contact"
-      }
-    ],
-    "first_seen": "2026-08-17",
-    "last_seen": "2026-08-17",
     "mention_count": 2
   },
   {
@@ -13189,6 +14141,29 @@
     "mention_count": 1
   },
   {
+    "id": "felipe",
+    "category": "pest control",
+    "categories": [
+      "pest control"
+    ],
+    "name": "Felipe",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Felipe is very good 👍🏽",
+        "date": "2026-11-16",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-11-16",
+    "mention_count": 1
+  },
+  {
     "id": "habitat-pest-control",
     "category": "pest control",
     "categories": [
@@ -13308,35 +14283,55 @@
     "mention_count": 1
   },
   {
-    "id": "chris-klein",
-    "category": "pet sitting",
+    "id": "smilin-dogs",
+    "category": "pet sitter",
     "categories": [
-      "pet sitting",
-      "vet"
+      "pet sitter"
     ],
-    "name": "Chris Klein",
+    "name": "Smilin dogs",
     "contact": {
-      "phones": [
-        "(408) 806-7845"
-      ],
+      "phones": [],
       "emails": [],
       "websites": []
     },
     "mentions": [
       {
-        "quote": "Contact: Chris Klein (+1 (408) 806-7845)",
-        "date": "2026-09-08",
+        "quote": "Smilin dogs for both our dogs",
+        "date": "2026-12-04",
         "type": "contact"
       },
       {
-        "quote": "Contact: Chris Klein (+1 (408) 806-7845)",
-        "date": "2026-10-02",
+        "quote": "Yes it's in San Carlos for overnight stays. For weekly long walks in half moon Bay they pickup and dropoff.",
+        "date": "2026-12-04",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mention_count": 2
+  },
+  {
+    "id": "ry-the-pet-guy",
+    "category": "pet sitter",
+    "categories": [
+      "pet sitter"
+    ],
+    "name": "Ry the pet guy",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Ry the pet guy. Look him up. Provides daycare and boarding.",
+        "date": "2026-12-06",
         "type": "contact"
       }
     ],
-    "first_seen": "2026-09-08",
-    "last_seen": "2026-10-02",
-    "mention_count": 2
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mention_count": 1
   },
   {
     "id": "sprouts",
@@ -13360,6 +14355,45 @@
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
     "mention_count": 1
+  },
+  {
+    "id": "verizon",
+    "category": "phone carrier",
+    "categories": [
+      "phone carrier",
+      "telecom"
+    ],
+    "name": "Verizon",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Internet suggests that Verizon is particularly bad because of some disagreement with the city. I am moving to AT&T from Verizon.",
+        "date": "2026-08-10",
+        "type": "review"
+      },
+      {
+        "quote": "We also got Verizon booster for our house that connects to Ethernet.",
+        "date": "2026-08-10",
+        "type": "review"
+      },
+      {
+        "quote": "We switched from T-Mobile due to similar challenges in LAH. We have Verizon and AT&T and both work well.",
+        "date": "2026-11-24",
+        "type": "review"
+      },
+      {
+        "quote": "Still bad. We switched to Verizon last year and the coverage is much better than t-mobile in LAH.",
+        "date": "2026-11-25",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-08-10",
+    "last_seen": "2026-11-25",
+    "mention_count": 4
   },
   {
     "id": "at-t",
@@ -13414,34 +14448,6 @@
       },
       {
         "quote": "International is great but local is terrible",
-        "date": "2026-08-10",
-        "type": "review"
-      }
-    ],
-    "first_seen": "2026-08-10",
-    "last_seen": "2026-08-10",
-    "mention_count": 2
-  },
-  {
-    "id": "verizon",
-    "category": "phone carrier",
-    "categories": [
-      "phone carrier"
-    ],
-    "name": "Verizon",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "Internet suggests that Verizon is particularly bad because of some disagreement with the city. I am moving to AT&T from Verizon.",
-        "date": "2026-08-10",
-        "type": "review"
-      },
-      {
-        "quote": "We also got Verizon booster for our house that connects to Ethernet.",
         "date": "2026-08-10",
         "type": "review"
       }
@@ -13878,7 +14884,8 @@
     "category": "plumber",
     "categories": [
       "plumber",
-      "septic tank"
+      "septic tank",
+      "sump pump cleaning"
     ],
     "name": "Castle Pumping and Plumbing",
     "contact": {
@@ -13938,11 +14945,16 @@
         "quote": "Javier Castle Plumbing sent folks asap to us in an emergency: +1 (408) 417-3091",
         "date": "2026-11-09",
         "type": "contact"
+      },
+      {
+        "quote": "Contact: Javier Castillo (+1 (408) 417-3091)",
+        "date": "2026-11-28",
+        "type": "contact"
       }
     ],
     "first_seen": "2026-01-09",
-    "last_seen": "2026-11-09",
-    "mention_count": 10
+    "last_seen": "2026-11-28",
+    "mention_count": 11
   },
   {
     "id": "24-hour-drain-pro-plumbing",
@@ -14329,6 +15341,36 @@
     ],
     "first_seen": "2026-03-23",
     "last_seen": "2026-03-23",
+    "mention_count": 1
+  },
+  {
+    "id": "water-heater-boys",
+    "category": "plumber",
+    "categories": [
+      "plumber"
+    ],
+    "name": "Water Heater Boys",
+    "contact": {
+      "phones": [
+        "(650) 844-2305"
+      ],
+      "emails": [
+        "support@waterheaterboysllc.com"
+      ],
+      "websites": [
+        "waterheaterboysllc.com",
+        "www.waterheaterboys.com"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Water Heater Boys\n650-844-2305 | support@waterheaterboysllc.com | www.waterheaterboys.com",
+        "date": "2026-11-20",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
     "mention_count": 1
   },
   {
@@ -15364,11 +16406,39 @@
         "quote": "Try Los Gatos roofing. They did ours with gutter guards along with new roof. Best company for anything roof related",
         "date": "2026-10-17",
         "type": "contact"
+      },
+      {
+        "quote": "Los Gatos Roofing were super prompt and took care of our leak in past. Quality work and had fair pricing as well.",
+        "date": "2026-11-20",
+        "type": "review"
       }
     ],
     "first_seen": "2026-02-17",
-    "last_seen": "2026-10-17",
-    "mention_count": 2
+    "last_seen": "2026-11-20",
+    "mention_count": 3
+  },
+  {
+    "id": "bill-hamilton-roofing",
+    "category": "roofer",
+    "categories": [
+      "roofer"
+    ],
+    "name": "Bill Hamilton Roofing",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Bill Hamilton Roofing is also pretty good.",
+        "date": "2026-11-20",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
+    "mention_count": 1
   },
   {
     "id": "done-right-roofing",
@@ -15396,6 +16466,56 @@
     "mention_count": 1
   },
   {
+    "id": "top-roofing",
+    "category": "roofer",
+    "categories": [
+      "roofer"
+    ],
+    "name": "Top roofing",
+    "contact": {
+      "phones": [
+        "(669) 777-8077"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "I know a very good roofing company. They took care of the leak for me last year. You can see if they are available. \n\nTop roofing , Tal 669-777-8077",
+        "date": "2026-11-20",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
+    "mention_count": 1
+  },
+  {
+    "id": "top-tier-roofing",
+    "category": "roofer",
+    "categories": [
+      "roofer"
+    ],
+    "name": "Top Tier Roofing",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.google.com/search?client=ms-android-google&hs=VhhB&aep=1&cs=1&hl=en&sca_esv=6b3af2aa233f0635&output=search&kgmid=/g/11kxsywfcs&q=Top+Tier+Roofing&shem=epsd1,ltae,rimspwouoe&shndl=30&source=sh/x/loc/act/m1/4&kgs=e4272728c54e015b&utm_source=epsd1,ltae,rimspwouoe,sh/x/loc/act/m1/4"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "https://share.google/MWkhDmobbqqBq2N7U",
+        "date": "2026-11-20",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
+    "mention_count": 1
+  },
+  {
     "id": "perspire",
     "category": "sauna",
     "categories": [
@@ -15416,6 +16536,52 @@
     ],
     "first_seen": "2026-05-31",
     "last_seen": "2026-05-31",
+    "mention_count": 1
+  },
+  {
+    "id": "front-point",
+    "category": "security system",
+    "categories": [
+      "security system"
+    ],
+    "name": "Front point",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Front point for last 10 years, pretty happpy",
+        "date": "2026-11-26",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-26",
+    "last_seen": "2026-11-26",
+    "mention_count": 1
+  },
+  {
+    "id": "intelliguard",
+    "category": "security system",
+    "categories": [
+      "security system"
+    ],
+    "name": "Intelliguard",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Try Intelliguard they are really really good and great at monitoring",
+        "date": "2026-11-26",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-26",
+    "last_seen": "2026-11-26",
     "mention_count": 1
   },
   {
@@ -15872,6 +17038,29 @@
     ],
     "first_seen": "2026-05-17",
     "last_seen": "2026-05-17",
+    "mention_count": 1
+  },
+  {
+    "id": "naatak",
+    "category": "theater",
+    "categories": [
+      "theater"
+    ],
+    "name": "Naatak",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "On the other hand, I went to Naatak’s ‘Act Four’ and am a part of Naatak since its inception. This one you can take any highschooler with joy. They will have fun along with many insights and it is in english.",
+        "date": "2026-11-21",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-21",
+    "last_seen": "2026-11-21",
     "mention_count": 1
   },
   {
@@ -16369,6 +17558,56 @@
     "mention_count": 1
   },
   {
+    "id": "espinoza-tree-service",
+    "category": "tree service",
+    "categories": [
+      "tree service"
+    ],
+    "name": "Espinoza Tree Service",
+    "contact": {
+      "phones": [
+        "(408) 428-2964"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Contact: Espinoza Tree Service (+1 (408) 428-2964)",
+        "date": "2026-11-20",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
+    "mention_count": 1
+  },
+  {
+    "id": "rodriguez-tree-service",
+    "category": "tree service",
+    "categories": [
+      "tree service"
+    ],
+    "name": "Rodriguez tree service",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.google.com/search?client=ms-android-google&hs=aN2q&sca_esv=eb0e27f25aa9f8c7&hl=en-US&cs=1&sxsrf=AKL5yDjG2viKhIeWgPcwCKmXsCgEVgVyGg:1795197224048&kgmid=/g/11c57yjknq&q=Rodriguez+Tree+Service&shem=dlvs1,epsd1,ltae,rimspwouoe&shndl=30&source=sh/x/loc/uni/m1/2&kgs=76a362d38d88bd88&utm_source=dlvs1,epsd1,ltae,rimspwouoe,sh/x/loc/uni/m1/2"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "Rodriguez tree service \nhttps://share.google/2xpHOQDydMuPfxfRm",
+        "date": "2026-11-20",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-11-20",
+    "mention_count": 1
+  },
+  {
     "id": "west-valley-arborists",
     "category": "tree service",
     "categories": [
@@ -16625,6 +17864,40 @@
     ],
     "first_seen": "2026-08-11",
     "last_seen": "2026-08-11",
+    "mention_count": 2
+  },
+  {
+    "id": "crown-lsat",
+    "category": "tutoring",
+    "categories": [
+      "tutoring"
+    ],
+    "name": "Crown LSAT",
+    "contact": {
+      "phones": [],
+      "emails": [
+        "crownlsat@gmail.com"
+      ],
+      "websites": [
+        "http://crownlsat.com",
+        "https://www.linkedin.com/in/sameer-rai-082b12120/",
+        "gmail.com"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "FYI for your kids for Law, History, Politics college apps and career coaching and LSAT prep - offered by Samir Rai",
+        "date": "2026-11-29",
+        "type": "contact"
+      },
+      {
+        "quote": "FYI for your kids for Law, History, Politics college apps and career coaching and LSAT prep - offered by Samir Rai",
+        "date": "2026-11-29",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
     "mention_count": 2
   },
   {
@@ -17830,6 +19103,29 @@
     "mention_count": 1
   },
   {
+    "id": "lifesourcd",
+    "category": "water filtration",
+    "categories": [
+      "water filtration"
+    ],
+    "name": "lifesourcd",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "We used lifesourcd for a whole house filter. It doesnt soften water but it prevents the pipes from corrosion while avoiding salt and water wastage.",
+        "date": "2026-11-28",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-11-28",
+    "mention_count": 1
+  },
+  {
     "id": "flume",
     "category": "water monitoring",
     "categories": [
@@ -17969,6 +19265,75 @@
     "first_seen": "2026-02-15",
     "last_seen": "2026-05-28",
     "mention_count": 2
+  },
+  {
+    "id": "awni-rashid",
+    "category": "water softener",
+    "categories": [
+      "water softener"
+    ],
+    "name": "Awni Rashid",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Awni Rashid",
+        "date": "2026-11-27",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
+    "mention_count": 1
+  },
+  {
+    "id": "de-anza",
+    "category": "water softener",
+    "categories": [
+      "water softener"
+    ],
+    "name": "De Anza",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "We have de anza with kinetico. Love it",
+        "date": "2026-11-27",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
+    "mention_count": 1
+  },
+  {
+    "id": "pureflo",
+    "category": "water softener",
+    "categories": [
+      "water softener"
+    ],
+    "name": "PureFlo",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "We got Puronics Hydronex installed by PureFlo based on friends reco couple years ago and it has worked great for us",
+        "date": "2026-11-28",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-11-28",
+    "mention_count": 1
   },
   {
     "id": "ashail",
@@ -18179,6 +19544,56 @@
     "mention_count": 1
   },
   {
+    "id": "yoga-six",
+    "category": "yoga",
+    "categories": [
+      "yoga"
+    ],
+    "name": "Yoga Six",
+    "contact": {
+      "phones": [
+        "(650) 713-4555"
+      ],
+      "emails": [
+        "mountainviewgm@yogasix.com"
+      ],
+      "websites": [
+        "https://www.yogasix.com/location/mountain-view",
+        "yogasix.com"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "I go to YogaSix as well and love it",
+        "date": "2026-05-21",
+        "type": "review"
+      },
+      {
+        "quote": "it’s totally fine to take them to the beginner appropriate yoga class at Yoga Six or Yoga of Los Altos.",
+        "date": "2026-08-04",
+        "type": "review"
+      },
+      {
+        "quote": "I take my daughter to YogaSix ! She loves it.",
+        "date": "2026-11-23",
+        "type": "review"
+      },
+      {
+        "quote": "My daughter and I attend the Sunday 10:30-11:30am class. They finally got this amazing instructor. She’s so sweet and good with kids.",
+        "date": "2026-11-23",
+        "type": "review"
+      },
+      {
+        "quote": "https://www.yogasix.com/location/mountain-view\n\n555 San Antonio Rd., Mountain View\nFree parking in Parking Structure.\n\n+1 (650) 713-4555\nmountainviewgm@yogasix.com",
+        "date": "2026-11-23",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-05-21",
+    "last_seen": "2026-11-23",
+    "mention_count": 5
+  },
+  {
     "id": "california-yoga-studio",
     "category": "yoga",
     "categories": [
@@ -18233,34 +19648,6 @@
       }
     ],
     "first_seen": "2026-04-30",
-    "last_seen": "2026-08-04",
-    "mention_count": 2
-  },
-  {
-    "id": "yoga-six",
-    "category": "yoga",
-    "categories": [
-      "yoga"
-    ],
-    "name": "Yoga Six",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "I go to YogaSix as well and love it",
-        "date": "2026-05-21",
-        "type": "review"
-      },
-      {
-        "quote": "it’s totally fine to take them to the beginner appropriate yoga class at Yoga Six or Yoga of Los Altos.",
-        "date": "2026-08-04",
-        "type": "review"
-      }
-    ],
-    "first_seen": "2026-05-21",
     "last_seen": "2026-08-04",
     "mention_count": 2
   },

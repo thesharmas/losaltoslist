@@ -3,41 +3,41 @@
     "slug": "tutoring",
     "name": "Tutoring",
     "emoji": "📚",
-    "entry_count": 50,
-    "query_count": 66,
-    "last_activity": "2026-11-05"
+    "entry_count": 54,
+    "query_count": 70,
+    "last_activity": "2026-12-06"
   },
   {
     "slug": "catering",
     "name": "Catering",
     "emoji": "🍳",
     "entry_count": 54,
-    "query_count": 45,
-    "last_activity": "2026-10-31"
+    "query_count": 47,
+    "last_activity": "2026-11-25"
   },
   {
     "slug": "contractor",
     "name": "Contractor",
     "emoji": "🏗️",
-    "entry_count": 40,
-    "query_count": 49,
-    "last_activity": "2026-11-09"
+    "entry_count": 41,
+    "query_count": 51,
+    "last_activity": "2026-12-03"
   },
   {
     "slug": "doctor",
     "name": "Doctor",
     "emoji": "🏥",
-    "entry_count": 29,
-    "query_count": 28,
-    "last_activity": "2026-10-19"
+    "entry_count": 31,
+    "query_count": 31,
+    "last_activity": "2026-12-01"
   },
   {
     "slug": "landscaper",
     "name": "Landscaper",
     "emoji": "🌿",
-    "entry_count": 22,
-    "query_count": 34,
-    "last_activity": "2026-11-09"
+    "entry_count": 23,
+    "query_count": 35,
+    "last_activity": "2026-11-17"
   },
   {
     "slug": "cleaner",
@@ -45,39 +45,55 @@
     "emoji": "🧹",
     "entry_count": 19,
     "query_count": 29,
-    "last_activity": "2026-11-09"
+    "last_activity": "2026-12-02"
   },
   {
     "slug": "nanny",
     "name": "Nanny",
     "emoji": "👶",
-    "entry_count": 18,
-    "query_count": 27,
-    "last_activity": "2026-11-07"
+    "entry_count": 19,
+    "query_count": 29,
+    "last_activity": "2026-11-30"
   },
   {
     "slug": "plumber",
     "name": "Plumber",
     "emoji": "🔧",
-    "entry_count": 17,
-    "query_count": 24,
-    "last_activity": "2026-11-09"
+    "entry_count": 18,
+    "query_count": 26,
+    "last_activity": "2026-11-28"
   },
   {
     "slug": "pest-control",
     "name": "Pest Control",
     "emoji": "🐜",
-    "entry_count": 17,
-    "query_count": 14,
-    "last_activity": "2026-11-09"
+    "entry_count": 18,
+    "query_count": 15,
+    "last_activity": "2026-11-16"
   },
   {
     "slug": "appliance-repair",
     "name": "Appliance Repair",
     "emoji": "🔌",
-    "entry_count": 13,
-    "query_count": 21,
-    "last_activity": "2026-11-08"
+    "entry_count": 14,
+    "query_count": 22,
+    "last_activity": "2026-11-28"
+  },
+  {
+    "slug": "electrician",
+    "name": "Electrician",
+    "emoji": "⚡",
+    "entry_count": 12,
+    "query_count": 19,
+    "last_activity": "2026-11-19"
+  },
+  {
+    "slug": "handyman",
+    "name": "Handyman",
+    "emoji": "🔨",
+    "entry_count": 8,
+    "query_count": 27,
+    "last_activity": "2026-11-28"
   },
   {
     "slug": "tailor",
@@ -88,36 +104,28 @@
     "last_activity": "2026-10-29"
   },
   {
-    "slug": "electrician",
-    "name": "Electrician",
-    "emoji": "⚡",
-    "entry_count": 12,
-    "query_count": 17,
-    "last_activity": "2026-10-21"
-  },
-  {
-    "slug": "handyman",
-    "name": "Handyman",
-    "emoji": "🔨",
-    "entry_count": 7,
-    "query_count": 25,
-    "last_activity": "2026-11-09"
-  },
-  {
     "slug": "interior-design",
     "name": "Interior Design",
     "emoji": "🛋️",
-    "entry_count": 12,
-    "query_count": 11,
-    "last_activity": "2026-10-27"
+    "entry_count": 13,
+    "query_count": 13,
+    "last_activity": "2026-11-23"
   },
   {
     "slug": "lawyer",
     "name": "Lawyer",
     "emoji": "⚖️",
     "entry_count": 9,
-    "query_count": 15,
-    "last_activity": "2026-10-01"
+    "query_count": 16,
+    "last_activity": "2026-12-03"
+  },
+  {
+    "slug": "restaurant",
+    "name": "Restaurant",
+    "emoji": "🍽️",
+    "entry_count": 10,
+    "query_count": 11,
+    "last_activity": "2026-11-21"
   },
   {
     "slug": "therapist",
@@ -144,12 +152,12 @@
     "last_activity": "2026-08-22"
   },
   {
-    "slug": "restaurant",
-    "name": "Restaurant",
-    "emoji": "🍽️",
-    "entry_count": 10,
-    "query_count": 9,
-    "last_activity": "2026-10-22"
+    "slug": "cook",
+    "name": "Cook",
+    "emoji": "👨‍🍳",
+    "entry_count": 8,
+    "query_count": 13,
+    "last_activity": "2026-12-02"
   },
   {
     "slug": "dentist",
@@ -176,6 +184,14 @@
     "last_activity": "2026-10-31"
   },
   {
+    "slug": "mover",
+    "name": "Mover",
+    "emoji": "📦",
+    "entry_count": 8,
+    "query_count": 9,
+    "last_activity": "2026-12-03"
+  },
+  {
     "slug": "window-cleaning",
     "name": "Window Cleaning",
     "emoji": "🪟",
@@ -184,12 +200,12 @@
     "last_activity": "2026-10-16"
   },
   {
-    "slug": "mover",
-    "name": "Mover",
-    "emoji": "📦",
+    "slug": "tree-service",
+    "name": "Tree Service",
+    "emoji": "🌳",
     "entry_count": 7,
     "query_count": 8,
-    "last_activity": "2026-10-30"
+    "last_activity": "2026-11-20"
   },
   {
     "slug": "pool-service",
@@ -213,7 +229,15 @@
     "emoji": "🌡️",
     "entry_count": 6,
     "query_count": 7,
-    "last_activity": "2026-11-04"
+    "last_activity": "2026-11-20"
+  },
+  {
+    "slug": "accountant",
+    "name": "Accountant",
+    "emoji": "🧾",
+    "entry_count": 5,
+    "query_count": 8,
+    "last_activity": "2026-11-20"
   },
   {
     "slug": "aesthetician",
@@ -232,20 +256,12 @@
     "last_activity": "2026-10-04"
   },
   {
-    "slug": "cook",
-    "name": "Cook",
-    "emoji": "👨‍🍳",
-    "entry_count": 4,
-    "query_count": 9,
-    "last_activity": "2026-09-03"
-  },
-  {
-    "slug": "tree-service",
-    "name": "Tree Service",
-    "emoji": "🌳",
-    "entry_count": 5,
-    "query_count": 7,
-    "last_activity": "2026-11-05"
+    "slug": "dj",
+    "name": "Dj",
+    "emoji": "📌",
+    "entry_count": 6,
+    "query_count": 5,
+    "last_activity": "2026-11-16"
   },
   {
     "slug": "yoga",
@@ -253,7 +269,7 @@
     "emoji": "🧘",
     "entry_count": 7,
     "query_count": 3,
-    "last_activity": "2026-08-04"
+    "last_activity": "2026-11-23"
   },
   {
     "slug": "gardener",
@@ -264,20 +280,20 @@
     "last_activity": "2026-10-14"
   },
   {
-    "slug": "accountant",
-    "name": "Accountant",
-    "emoji": "🧾",
-    "entry_count": 4,
-    "query_count": 7,
-    "last_activity": "2026-10-15"
+    "slug": "notary",
+    "name": "Notary",
+    "emoji": "📌",
+    "entry_count": 6,
+    "query_count": 3,
+    "last_activity": "2026-11-26"
   },
   {
-    "slug": "dj",
-    "name": "Dj",
-    "emoji": "📌",
+    "slug": "roofer",
+    "name": "Roofer",
+    "emoji": "🏠",
     "entry_count": 5,
-    "query_count": 4,
-    "last_activity": "2026-08-03"
+    "query_count": 5,
+    "last_activity": "2026-11-20"
   },
   {
     "slug": "driving-school",
@@ -286,14 +302,6 @@
     "entry_count": 6,
     "query_count": 2,
     "last_activity": "2026-08-23"
-  },
-  {
-    "slug": "notary",
-    "name": "Notary",
-    "emoji": "📌",
-    "entry_count": 6,
-    "query_count": 2,
-    "last_activity": "2026-08-20"
   },
   {
     "slug": "painter",
@@ -310,6 +318,30 @@
     "entry_count": 6,
     "query_count": 2,
     "last_activity": "2026-08-24"
+  },
+  {
+    "slug": "vet",
+    "name": "Vet",
+    "emoji": "📌",
+    "entry_count": 5,
+    "query_count": 4,
+    "last_activity": "2026-12-01"
+  },
+  {
+    "slug": "water-softener",
+    "name": "Water Softener",
+    "emoji": "💧",
+    "entry_count": 5,
+    "query_count": 4,
+    "last_activity": "2026-11-28"
+  },
+  {
+    "slug": "dance-classes",
+    "name": "Dance Classes",
+    "emoji": "📌",
+    "entry_count": 6,
+    "query_count": 1,
+    "last_activity": "2026-12-06"
   },
   {
     "slug": "dry-cleaner",
@@ -357,7 +389,7 @@
     "emoji": "🎵",
     "entry_count": 5,
     "query_count": 2,
-    "last_activity": "2026-10-18"
+    "last_activity": "2026-11-28"
   },
   {
     "slug": "orthodontist",
@@ -373,15 +405,7 @@
     "emoji": "📌",
     "entry_count": 5,
     "query_count": 2,
-    "last_activity": "2026-08-10"
-  },
-  {
-    "slug": "vet",
-    "name": "Vet",
-    "emoji": "📌",
-    "entry_count": 5,
-    "query_count": 2,
-    "last_activity": "2026-10-02"
+    "last_activity": "2026-11-25"
   },
   {
     "slug": "dry-cleaning",
@@ -472,6 +496,14 @@
     "last_activity": "2026-10-18"
   },
   {
+    "slug": "security-system",
+    "name": "Security System",
+    "emoji": "📌",
+    "entry_count": 4,
+    "query_count": 1,
+    "last_activity": "2026-11-26"
+  },
+  {
     "slug": "elder-care",
     "name": "Elder Care",
     "emoji": "🧓",
@@ -480,12 +512,28 @@
     "last_activity": "2026-05-12"
   },
   {
-    "slug": "roofer",
-    "name": "Roofer",
-    "emoji": "🏠",
+    "slug": "gutter-cleaning",
+    "name": "Gutter Cleaning",
+    "emoji": "📌",
+    "entry_count": 3,
+    "query_count": 2,
+    "last_activity": "2026-11-21"
+  },
+  {
+    "slug": "pet-sitter",
+    "name": "Pet Sitter",
+    "emoji": "📌",
     "entry_count": 2,
     "query_count": 4,
-    "last_activity": "2026-10-17"
+    "last_activity": "2026-12-06"
+  },
+  {
+    "slug": "babysitter",
+    "name": "Babysitter",
+    "emoji": "👶",
+    "entry_count": 1,
+    "query_count": 5,
+    "last_activity": "2026-11-20"
   },
   {
     "slug": "bartender",
@@ -494,6 +542,14 @@
     "entry_count": 2,
     "query_count": 3,
     "last_activity": "2026-09-23"
+  },
+  {
+    "slug": "dance-instructor",
+    "name": "Dance Instructor",
+    "emoji": "📌",
+    "entry_count": 3,
+    "query_count": 1,
+    "last_activity": "2026-12-03"
   },
   {
     "slug": "garage-door-repair",
@@ -560,22 +616,6 @@
     "last_activity": "2026-09-15"
   },
   {
-    "slug": "water-softener",
-    "name": "Water Softener",
-    "emoji": "💧",
-    "entry_count": 2,
-    "query_count": 3,
-    "last_activity": "2026-05-28"
-  },
-  {
-    "slug": "babysitter",
-    "name": "Babysitter",
-    "emoji": "👶",
-    "entry_count": 1,
-    "query_count": 4,
-    "last_activity": "2026-09-30"
-  },
-  {
     "slug": "car-service",
     "name": "Car Service",
     "emoji": "📌",
@@ -632,12 +672,12 @@
     "last_activity": "2026-09-13"
   },
   {
-    "slug": "gutter-cleaning",
-    "name": "Gutter Cleaning",
+    "slug": "music-lessons",
+    "name": "Music Lessons",
     "emoji": "📌",
-    "entry_count": 2,
-    "query_count": 2,
-    "last_activity": "2026-06-03"
+    "entry_count": 3,
+    "query_count": 0,
+    "last_activity": "2026-12-06"
   },
   {
     "slug": "party-helper",
@@ -720,6 +760,22 @@
     "last_activity": "2026-06-17"
   },
   {
+    "slug": "event-organizer",
+    "name": "Event Organizer",
+    "emoji": "📌",
+    "entry_count": 2,
+    "query_count": 1,
+    "last_activity": "2026-11-21"
+  },
+  {
+    "slug": "fitness",
+    "name": "Fitness",
+    "emoji": "📌",
+    "entry_count": 2,
+    "query_count": 1,
+    "last_activity": "2026-11-23"
+  },
+  {
     "slug": "flooring",
     "name": "Flooring",
     "emoji": "📌",
@@ -749,7 +805,7 @@
     "emoji": "📌",
     "entry_count": 2,
     "query_count": 1,
-    "last_activity": "2026-04-24"
+    "last_activity": "2026-11-26"
   },
   {
     "slug": "martial-arts",
@@ -766,6 +822,14 @@
     "entry_count": 2,
     "query_count": 1,
     "last_activity": "2026-10-30"
+  },
+  {
+    "slug": "other",
+    "name": "Other",
+    "emoji": "📌",
+    "entry_count": 0,
+    "query_count": 5,
+    "last_activity": "2026-11-20"
   },
   {
     "slug": "pharmacy",
@@ -816,20 +880,20 @@
     "last_activity": "2026-07-28"
   },
   {
-    "slug": "dance-instructor",
-    "name": "Dance Instructor",
-    "emoji": "📌",
-    "entry_count": 2,
-    "query_count": 0,
-    "last_activity": "2026-10-08"
-  },
-  {
     "slug": "donation-center",
     "name": "Donation Center",
     "emoji": "📌",
     "entry_count": 2,
     "query_count": 0,
     "last_activity": "2026-06-13"
+  },
+  {
+    "slug": "event-staffing",
+    "name": "Event Staffing",
+    "emoji": "📌",
+    "entry_count": 2,
+    "query_count": 0,
+    "last_activity": "2026-11-26"
   },
   {
     "slug": "henna",
@@ -960,6 +1024,14 @@
     "last_activity": "2026-02-24"
   },
   {
+    "slug": "decorator",
+    "name": "Decorator",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 1,
+    "last_activity": "2026-11-19"
+  },
+  {
     "slug": "dog-walking",
     "name": "Dog Walking",
     "emoji": "📌",
@@ -1048,20 +1120,12 @@
     "last_activity": "2026-08-20"
   },
   {
-    "slug": "other",
-    "name": "Other",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 3,
-    "last_activity": "2026-10-10"
-  },
-  {
     "slug": "pet-sitting",
     "name": "Pet Sitting",
     "emoji": "📌",
     "entry_count": 1,
     "query_count": 1,
-    "last_activity": "2026-10-02"
+    "last_activity": "2026-11-16"
   },
   {
     "slug": "piano-teacher",
@@ -1093,7 +1157,15 @@
     "emoji": "📌",
     "entry_count": 1,
     "query_count": 1,
-    "last_activity": "2026-11-09"
+    "last_activity": "2026-11-28"
+  },
+  {
+    "slug": "solar",
+    "name": "Solar",
+    "emoji": "📌",
+    "entry_count": 0,
+    "query_count": 3,
+    "last_activity": "2026-11-21"
   },
   {
     "slug": "structural-engineer",
@@ -1110,6 +1182,14 @@
     "entry_count": 1,
     "query_count": 1,
     "last_activity": "2026-03-28"
+  },
+  {
+    "slug": "telecom",
+    "name": "Telecom",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 1,
+    "last_activity": "2026-11-25"
   },
   {
     "slug": "tennis-coaching",
@@ -1152,6 +1232,14 @@
     "last_activity": "2026-08-05"
   },
   {
+    "slug": "water-filtration",
+    "name": "Water Filtration",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 1,
+    "last_activity": "2026-11-28"
+  },
+  {
     "slug": "adu",
     "name": "Adu",
     "emoji": "📌",
@@ -1190,6 +1278,14 @@
     "entry_count": 1,
     "query_count": 0,
     "last_activity": "2026-09-06"
+  },
+  {
+    "slug": "cabinet-maker",
+    "name": "Cabinet Maker",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 0,
+    "last_activity": "2026-12-06"
   },
   {
     "slug": "care-services",
@@ -1240,14 +1336,6 @@
     "last_activity": "2026-10-26"
   },
   {
-    "slug": "event-staffing",
-    "name": "Event Staffing",
-    "emoji": "📌",
-    "entry_count": 1,
-    "query_count": 0,
-    "last_activity": "2026-09-21"
-  },
-  {
     "slug": "farmers-market",
     "name": "Farmers Market",
     "emoji": "📌",
@@ -1288,6 +1376,14 @@
     "last_activity": "2026-09-18"
   },
   {
+    "slug": "life-coaching",
+    "name": "Life Coaching",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 0,
+    "last_activity": "2026-12-06"
+  },
+  {
     "slug": "marble-quartz-fabricator",
     "name": "Marble/Quartz Fabricator",
     "emoji": "📌",
@@ -1304,12 +1400,12 @@
     "last_activity": "2026-10-04"
   },
   {
-    "slug": "music-lessons",
-    "name": "Music Lessons",
+    "slug": "nail-salon",
+    "name": "Nail Salon",
     "emoji": "📌",
     "entry_count": 1,
     "query_count": 0,
-    "last_activity": "2026-09-19"
+    "last_activity": "2026-11-18"
   },
   {
     "slug": "obgyn",
@@ -1344,20 +1440,20 @@
     "last_activity": "2026-08-30"
   },
   {
+    "slug": "professional-organizer",
+    "name": "Professional Organizer",
+    "emoji": "📌",
+    "entry_count": 0,
+    "query_count": 2,
+    "last_activity": "2026-12-06"
+  },
+  {
     "slug": "retail",
     "name": "Retail",
     "emoji": "📌",
     "entry_count": 1,
     "query_count": 0,
     "last_activity": "2026-09-03"
-  },
-  {
-    "slug": "solar",
-    "name": "Solar",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 2,
-    "last_activity": "2026-09-26"
   },
   {
     "slug": "summer-camp",
@@ -1368,12 +1464,28 @@
     "last_activity": "2026-06-19"
   },
   {
+    "slug": "sump-pump-cleaning",
+    "name": "Sump Pump Cleaning",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 0,
+    "last_activity": "2026-11-28"
+  },
+  {
     "slug": "swim-club",
     "name": "Swim Club",
     "emoji": "📌",
     "entry_count": 1,
     "query_count": 0,
     "last_activity": "2026-03-31"
+  },
+  {
+    "slug": "theater",
+    "name": "Theater",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 0,
+    "last_activity": "2026-11-21"
   },
   {
     "slug": "urgent-care",
@@ -1608,20 +1720,20 @@
     "last_activity": "2026-03-18"
   },
   {
-    "slug": "fitness",
-    "name": "Fitness",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 1,
-    "last_activity": "2026-10-18"
-  },
-  {
     "slug": "fitness-instructor",
     "name": "Fitness Instructor",
     "emoji": "📌",
     "entry_count": 0,
     "query_count": 1,
     "last_activity": "2026-10-02"
+  },
+  {
+    "slug": "furniture-maker",
+    "name": "Furniture Maker",
+    "emoji": "📌",
+    "entry_count": 0,
+    "query_count": 1,
+    "last_activity": "2026-11-17"
   },
   {
     "slug": "furniture-repair",
@@ -1824,14 +1936,6 @@
     "last_activity": "2026-05-27"
   },
   {
-    "slug": "pet-sitter",
-    "name": "Pet Sitter",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 1,
-    "last_activity": "2026-09-19"
-  },
-  {
     "slug": "real-estate",
     "name": "Real Estate",
     "emoji": "📌",
@@ -1846,6 +1950,14 @@
     "entry_count": 0,
     "query_count": 1,
     "last_activity": "2026-05-04"
+  },
+  {
+    "slug": "security",
+    "name": "Security",
+    "emoji": "📌",
+    "entry_count": 0,
+    "query_count": 1,
+    "last_activity": "2026-11-20"
   },
   {
     "slug": "senior-living",
@@ -1886,6 +1998,14 @@
     "entry_count": 0,
     "query_count": 1,
     "last_activity": "2026-03-17"
+  },
+  {
+    "slug": "sump-pump",
+    "name": "Sump Pump",
+    "emoji": "📌",
+    "entry_count": 0,
+    "query_count": 1,
+    "last_activity": "2026-11-28"
   },
   {
     "slug": "tennis-lessons",
@@ -1934,14 +2054,6 @@
     "entry_count": 0,
     "query_count": 1,
     "last_activity": "2026-01-26"
-  },
-  {
-    "slug": "water-filtration",
-    "name": "Water Filtration",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 1,
-    "last_activity": "2026-03-19"
   },
   {
     "slug": "web-design",
