@@ -15055,6 +15055,34 @@
     "mention_count": 2
   },
   {
+    "id": "navien",
+    "category": "plumber",
+    "categories": [
+      "plumber"
+    ],
+    "name": "Navien",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "We have a Navien (i dont remember exact model number)For use in 3 bathrooms its a medium use",
+        "date": "2026-12-08",
+        "type": "review"
+      },
+      {
+        "quote": "This is a good size unit - I have this one for main floor- works fine",
+        "date": "2026-12-08",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 2
+  },
+  {
     "id": "roto-rooter",
     "category": "plumber",
     "categories": [

@@ -3,9 +3,9 @@
 > Community-sourced directory of local service providers (plumbers, tutors,
 > doctors, caterers, contractors, and more) for Los Altos, CA and nearby.
 > Auto-generated from a neighborhood WhatsApp group's recommendations and
-> updated daily. 752 providers across
+> updated daily. 753 providers across
 > 262 categories; 404 entries include direct
-> contact info. Last updated 2026-12-07.
+> contact info. Last updated 2026-12-08.
 
 All data is plain JSON, no auth required. Fetch the raw files directly:
 
@@ -21,14 +21,14 @@ All data is plain JSON, no auth required. Fetch the raw files directly:
 
 ## Top categories
 
-- 📚 Tutoring: 54 providers, 70 requests
+- 📚 Tutoring: 54 providers, 71 requests
 - 🍳 Catering: 54 providers, 47 requests
 - 🏗️ Contractor: 41 providers, 51 requests
 - 🏥 Doctor: 31 providers, 31 requests
 - 🌿 Landscaper: 23 providers, 35 requests
 - 🧹 Cleaner: 19 providers, 29 requests
 - 👶 Nanny: 19 providers, 29 requests
-- 🔧 Plumber: 18 providers, 26 requests
+- 🔧 Plumber: 19 providers, 28 requests
 - 🐜 Pest Control: 18 providers, 15 requests
 - 🔌 Appliance Repair: 14 providers, 22 requests
 - ⚡ Electrician: 12 providers, 19 requests
