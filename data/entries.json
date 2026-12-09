@@ -3756,35 +3756,6 @@
     "mention_count": 2
   },
   {
-    "id": "washmix",
-    "category": "cleaner",
-    "categories": [
-      "cleaner",
-      "dry cleaning"
-    ],
-    "name": "Washmix",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "Washmix in Mountain View is excellent. They do home pickups and drop offs.",
-        "date": "2026-02-18",
-        "type": "contact"
-      },
-      {
-        "quote": "Thank you! Just tried them and they were great.",
-        "date": "2026-02-23",
-        "type": "review"
-      }
-    ],
-    "first_seen": "2026-02-18",
-    "last_seen": "2026-02-23",
-    "mention_count": 2
-  },
-  {
     "id": "bertha-lujano",
     "category": "cleaner",
     "categories": [
@@ -9204,6 +9175,100 @@
     "mention_count": 1
   },
   {
+    "id": "bharat-bazar",
+    "category": "grocery delivery",
+    "categories": [
+      "grocery delivery"
+    ],
+    "name": "Bharat Bazar",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "I also use Bharat Bazar online. They use DoorDash to deliver.",
+        "date": "2026-12-08",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 1
+  },
+  {
+    "id": "icc-sunnyvale-or-cupertino",
+    "category": "grocery delivery",
+    "categories": [
+      "grocery delivery"
+    ],
+    "name": "ICC Sunnyvale or Cupertino",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "I get ICC Sunnyvale or Cupertino to deliver. Often enough the bill is more than $75 and delivery is free.",
+        "date": "2026-12-08",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 1
+  },
+  {
+    "id": "namastecart",
+    "category": "grocery delivery",
+    "categories": [
+      "grocery delivery"
+    ],
+    "name": "Namastecart",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Namastecart. Also free if more than 70$",
+        "date": "2026-12-08",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 1
+  },
+  {
+    "id": "unnamed-3097914198",
+    "category": "grocery delivery",
+    "categories": [
+      "grocery delivery"
+    ],
+    "name": null,
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.groceryonwheel.com/"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "https://www.groceryonwheel.com/",
+        "date": "2026-12-08",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 1
+  },
+  {
     "id": "namastecart-com",
     "category": "grocery service",
     "categories": [
@@ -11168,6 +11233,48 @@
     "first_seen": "2026-05-22",
     "last_seen": "2026-05-22",
     "mention_count": 1
+  },
+  {
+    "id": "washmix",
+    "category": "laundry",
+    "categories": [
+      "laundry",
+      "cleaner",
+      "dry cleaning"
+    ],
+    "name": "Washmix",
+    "contact": {
+      "phones": [
+        "(650) 533-5127"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Washmix in Mountain View is excellent. They do home pickups and drop offs.",
+        "date": "2026-02-18",
+        "type": "contact"
+      },
+      {
+        "quote": "Thank you! Just tried them and they were great.",
+        "date": "2026-02-23",
+        "type": "review"
+      },
+      {
+        "quote": "Washmix is pretty good, they pick it up from your home or drop off in mountain view",
+        "date": "2026-12-09",
+        "type": "review"
+      },
+      {
+        "quote": "WashMix (650) 533-5127",
+        "date": "2026-12-09",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-12-09",
+    "mention_count": 4
   },
   {
     "id": "santa-clara-county-sheriff-s-office",
@@ -15025,6 +15132,39 @@
     "mention_count": 3
   },
   {
+    "id": "navien",
+    "category": "plumber",
+    "categories": [
+      "plumber"
+    ],
+    "name": "Navien",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "We have a Navien (i dont remember exact model number)For use in 3 bathrooms its a medium use",
+        "date": "2026-12-08",
+        "type": "review"
+      },
+      {
+        "quote": "This is a good size unit - I have this one for main floor- works fine",
+        "date": "2026-12-08",
+        "type": "review"
+      },
+      {
+        "quote": "Tankless -Navien - has worked well for us.",
+        "date": "2026-12-08",
+        "type": "review"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 3
+  },
+  {
     "id": "brad-shue",
     "category": "plumber",
     "categories": [
@@ -15052,34 +15192,6 @@
     ],
     "first_seen": "2026-07-08",
     "last_seen": "2026-07-13",
-    "mention_count": 2
-  },
-  {
-    "id": "navien",
-    "category": "plumber",
-    "categories": [
-      "plumber"
-    ],
-    "name": "Navien",
-    "contact": {
-      "phones": [],
-      "emails": [],
-      "websites": []
-    },
-    "mentions": [
-      {
-        "quote": "We have a Navien (i dont remember exact model number)For use in 3 bathrooms its a medium use",
-        "date": "2026-12-08",
-        "type": "review"
-      },
-      {
-        "quote": "This is a good size unit - I have this one for main floor- works fine",
-        "date": "2026-12-08",
-        "type": "review"
-      }
-    ],
-    "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
     "mention_count": 2
   },
   {
@@ -18353,6 +18465,31 @@
     "mention_count": 1
   },
   {
+    "id": "let-s-play-drums",
+    "category": "tutoring",
+    "categories": [
+      "tutoring"
+    ],
+    "name": "Let's Play Drums",
+    "contact": {
+      "phones": [
+        "(650) 766-3496"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Marc at ‘Let’s Play Drums’ in south Los Altos has an amazing studio and is fun to learn from.",
+        "date": "2026-12-08",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mention_count": 1
+  },
+  {
     "id": "lopa",
     "category": "tutoring",
     "categories": [
@@ -19105,6 +19242,29 @@
     ],
     "first_seen": "2026-09-26",
     "last_seen": "2026-09-26",
+    "mention_count": 1
+  },
+  {
+    "id": "iskcon-mountain-view",
+    "category": "volunteering",
+    "categories": [
+      "volunteering"
+    ],
+    "name": "ISKCON Mountain View",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Our temple iskcon mountain view has many seva opportunities all throughout the year..pls ping me for details.",
+        "date": "2026-12-08",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
     "mention_count": 1
   },
   {

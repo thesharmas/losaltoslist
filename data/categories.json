@@ -3,7 +3,7 @@
     "slug": "tutoring",
     "name": "Tutoring",
     "emoji": "📚",
-    "entry_count": 54,
+    "entry_count": 55,
     "query_count": 71,
     "last_activity": "2026-12-08"
   },
@@ -12,8 +12,8 @@
     "name": "Catering",
     "emoji": "🍳",
     "entry_count": 54,
-    "query_count": 47,
-    "last_activity": "2026-11-25"
+    "query_count": 48,
+    "last_activity": "2026-12-08"
   },
   {
     "slug": "contractor",
@@ -45,7 +45,7 @@
     "emoji": "🧹",
     "entry_count": 19,
     "query_count": 29,
-    "last_activity": "2026-12-02"
+    "last_activity": "2026-12-09"
   },
   {
     "slug": "nanny",
@@ -413,7 +413,7 @@
     "emoji": "👔",
     "entry_count": 4,
     "query_count": 3,
-    "last_activity": "2026-10-23"
+    "last_activity": "2026-12-09"
   },
   {
     "slug": "massage",
@@ -448,6 +448,14 @@
     "last_activity": "2026-10-28"
   },
   {
+    "slug": "grocery-delivery",
+    "name": "Grocery Delivery",
+    "emoji": "📌",
+    "entry_count": 4,
+    "query_count": 2,
+    "last_activity": "2026-12-08"
+  },
+  {
     "slug": "bank",
     "name": "Bank",
     "emoji": "📌",
@@ -470,6 +478,14 @@
     "entry_count": 3,
     "query_count": 3,
     "last_activity": "2026-08-26"
+  },
+  {
+    "slug": "elder-care",
+    "name": "Elder Care",
+    "emoji": "🧓",
+    "entry_count": 2,
+    "query_count": 5,
+    "last_activity": "2026-12-09"
   },
   {
     "slug": "homeowner-insurance",
@@ -502,14 +518,6 @@
     "entry_count": 4,
     "query_count": 1,
     "last_activity": "2026-11-26"
-  },
-  {
-    "slug": "elder-care",
-    "name": "Elder Care",
-    "emoji": "🧓",
-    "entry_count": 2,
-    "query_count": 4,
-    "last_activity": "2026-05-12"
   },
   {
     "slug": "gutter-cleaning",
@@ -920,6 +928,14 @@
     "last_activity": "2026-10-18"
   },
   {
+    "slug": "laundry",
+    "name": "Laundry",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 2,
+    "last_activity": "2026-12-09"
+  },
+  {
     "slug": "lifeguard",
     "name": "Lifeguard",
     "emoji": "📌",
@@ -1222,6 +1238,14 @@
     "entry_count": 1,
     "query_count": 1,
     "last_activity": "2026-06-22"
+  },
+  {
+    "slug": "volunteering",
+    "name": "Volunteering",
+    "emoji": "📌",
+    "entry_count": 1,
+    "query_count": 1,
+    "last_activity": "2026-12-08"
   },
   {
     "slug": "waste-disposal",
@@ -1760,14 +1784,6 @@
     "last_activity": "2026-10-02"
   },
   {
-    "slug": "grocery-delivery",
-    "name": "Grocery Delivery",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 1,
-    "last_activity": "2026-04-25"
-  },
-  {
     "slug": "househelp",
     "name": "Househelp",
     "emoji": "📌",
@@ -1822,14 +1838,6 @@
     "entry_count": 0,
     "query_count": 1,
     "last_activity": "2026-01-09"
-  },
-  {
-    "slug": "laundry",
-    "name": "Laundry",
-    "emoji": "📌",
-    "entry_count": 0,
-    "query_count": 1,
-    "last_activity": "2026-10-13"
   },
   {
     "slug": "lighting",
