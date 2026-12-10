@@ -3531,7 +3531,8 @@
     "category": "cleaner",
     "categories": [
       "cleaner",
-      "cook"
+      "cook",
+      "elder care"
     ],
     "name": "Helper Genie",
     "contact": {
@@ -3556,11 +3557,16 @@
         "quote": "https://www.helpergenie.com/ \n\nHelper Genie is also a great resource for local Indian help including cooks.",
         "date": "2026-12-02",
         "type": "contact"
+      },
+      {
+        "quote": "Try https://www.helpergenie.com/ if closer cultural background is helpful?",
+        "date": "2026-12-09",
+        "type": "contact"
       }
     ],
     "first_seen": "2026-08-19",
-    "last_seen": "2026-12-02",
-    "mention_count": 3
+    "last_seen": "2026-12-09",
+    "mention_count": 4
   },
   {
     "id": "minerva",
@@ -6553,6 +6559,29 @@
     "mention_count": 1
   },
   {
+    "id": "dr-basina",
+    "category": "doctor",
+    "categories": [
+      "doctor"
+    ],
+    "name": "Dr. Basina",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Dr. Basina, Stanford University",
+        "date": "2026-12-10",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "mention_count": 1
+  },
+  {
     "id": "dr-brian-lee",
     "category": "doctor",
     "categories": [
@@ -6671,6 +6700,29 @@
     ],
     "first_seen": "2026-08-30",
     "last_seen": "2026-08-30",
+    "mention_count": 1
+  },
+  {
+    "id": "dr-julia-chang",
+    "category": "doctor",
+    "categories": [
+      "doctor"
+    ],
+    "name": "Dr. Julia Chang",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Dr. Julia Chang, Stanford",
+        "date": "2026-12-10",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
     "mention_count": 1
   },
   {
@@ -11441,6 +11493,56 @@
     ],
     "first_seen": "2026-09-30",
     "last_seen": "2026-09-30",
+    "mention_count": 1
+  },
+  {
+    "id": "saajco",
+    "category": "lawyer",
+    "categories": [
+      "lawyer"
+    ],
+    "name": "SAAJCO",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "SAAJCO or Chugh Immigration",
+        "date": "2026-12-09",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "mention_count": 1
+  },
+  {
+    "id": "santa-clara-county-rapid-response-network",
+    "category": "lawyer",
+    "categories": [
+      "lawyer"
+    ],
+    "name": "Santa Clara County Rapid Response Network",
+    "contact": {
+      "phones": [
+        "(408) 290-1144"
+      ],
+      "emails": [],
+      "websites": [
+        "https://www.amigoscenter.com/rapid-respon"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "So awful that this is happening more and more in our area now. I hope these resources below for Rapid Response can assist. It does seem that the more community support someone has can make a difference.\n\nSanta Clara County Rapid Response Network\nHotline: 408-290-1144\nWebsite:https://www.amigoscen...",
+        "date": "2026-12-09",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
     "mention_count": 1
   },
   {
