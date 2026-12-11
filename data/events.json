@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T05:20:44Z",
+  "generated_at": "2026-12-11T05:15:25Z",
   "groups": [
    "Los Altos neighborhood WhatsApp groups"
   ],
-  "upcoming_count": 5,
+  "upcoming_count": 7,
   "promo_count": 15,
   "schema_version": 3
  },
@@ -82,13 +82,31 @@
    "from_image": true
   },
   {
+   "id": "evt_bd6187b22b41",
+   "title": "Los Altos Holiday Market",
+   "kind": "local",
+   "start_date": "2026-12-10",
+   "end_date": null,
+   "time": "4 PM - 8 PM",
+   "venue": null,
+   "city": "Los Altos",
+   "organizer": null,
+   "cost": null,
+   "url": "https://www.instagram.com/eliolivingco?evlk=N3ZveDAzb3ZvbHAx&utm_source=qr",
+   "recurrence": null,
+   "description": "Elioliving will be at the Los Altos Holiday market.",
+   "first_seen": "2026-12-10T20:30:10Z",
+   "last_seen": "2026-12-10T20:30:10Z",
+   "from_image": false
+  },
+  {
    "id": "evt_1b769ee81672",
    "title": "Holiday Pottery Sale",
    "kind": "local",
    "start_date": "2026-12-11",
    "end_date": "2026-12-12",
    "time": "10 AM - 5 PM",
-   "venue": null,
+   "venue": "514 Distel Drive",
    "city": "Los Altos",
    "organizer": "Maati Ceramics",
    "cost": null,
@@ -96,8 +114,26 @@
    "recurrence": null,
    "description": "You're invited to a holiday pottery sale by Maati Ceramics.",
    "first_seen": "2026-11-21T02:36:29Z",
-   "last_seen": "2026-11-21T02:36:29Z",
+   "last_seen": "2026-12-11T04:18:57Z",
    "from_image": true
+  },
+  {
+   "id": "evt_bca4f497d3e1",
+   "title": "SOLAH Monthly Meeting",
+   "kind": "local",
+   "start_date": "2027-01-12",
+   "end_date": null,
+   "time": "10:30 AM",
+   "venue": "Los Altos Community Center, 97 Hillview Avenue",
+   "city": "Los Altos",
+   "organizer": "SOLAH",
+   "cost": null,
+   "url": null,
+   "recurrence": "every 2nd Tuesday",
+   "description": "The SOLAH group meets every month for elderly residents of Los Altos and Los Altos Hills.",
+   "first_seen": "2026-12-10T23:19:51Z",
+   "last_seen": "2026-12-10T23:19:51Z",
+   "from_image": false
   }
  ],
  "promos": [
