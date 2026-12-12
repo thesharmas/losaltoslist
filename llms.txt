@@ -3,9 +3,9 @@
 > Community-sourced directory of local service providers (plumbers, tutors,
 > doctors, caterers, contractors, and more) for Los Altos, CA and nearby.
 > Auto-generated from a neighborhood WhatsApp group's recommendations and
-> updated daily. 763 providers across
+> updated daily. 764 providers across
 > 263 categories; 408 entries include direct
-> contact info. Last updated 2026-12-11.
+> contact info. Last updated 2026-12-12.
 
 All data is plain JSON, no auth required. Fetch the raw files directly:
 
@@ -34,7 +34,7 @@ All data is plain JSON, no auth required. Fetch the raw files directly:
 - ⚡ Electrician: 12 providers, 19 requests
 - 🔨 Handyman: 8 providers, 27 requests
 - 🪡 Tailor: 12 providers, 19 requests
-- ⚖️ Lawyer: 11 providers, 18 requests
+- ⚖️ Lawyer: 12 providers, 18 requests
 - 🛋️ Interior Design: 13 providers, 13 requests
 
 ## Notes

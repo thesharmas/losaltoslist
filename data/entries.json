@@ -11379,6 +11379,29 @@
     "mention_count": 1
   },
   {
+    "id": "catholic-charities",
+    "category": "lawyer",
+    "categories": [
+      "lawyer"
+    ],
+    "name": "Catholic Charities",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "There are immigration lawyers at Catholic Charities who might be able to help.",
+        "date": "2026-12-11",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mention_count": 1
+  },
+  {
     "id": "cyrus-mehta",
     "category": "lawyer",
     "categories": [
