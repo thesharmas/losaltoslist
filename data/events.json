@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T05:15:25Z",
+  "generated_at": "2026-12-12T05:15:23Z",
   "groups": [
    "Los Altos neighborhood WhatsApp groups"
   ],
   "upcoming_count": 7,
-  "promo_count": 15,
+  "promo_count": 16,
   "schema_version": 3
  },
  "events": [
@@ -114,7 +114,7 @@
    "recurrence": null,
    "description": "You're invited to a holiday pottery sale by Maati Ceramics.",
    "first_seen": "2026-11-21T02:36:29Z",
-   "last_seen": "2026-12-11T04:18:57Z",
+   "last_seen": "2026-12-11T21:16:24Z",
    "from_image": true
   },
   {
@@ -137,6 +137,16 @@
   }
  ],
  "promos": [
+  {
+   "id": "prm_04a576fff527",
+   "name": "Pia Ka Ghar",
+   "what": "authentic Amrapali jewelry gifts",
+   "url": "http://www.piakaghar.com",
+   "description": "Visit Pia Ka Ghar for authentic Amrapali jewelry gifts for the holidays.",
+   "first_seen": "2026-12-11T12:39:17Z",
+   "last_seen": "2026-12-11T12:39:17Z",
+   "expires": "2027-02-09"
+  },
   {
    "id": "prm_1673c2a387e9",
    "name": "PNG Jewelers",
