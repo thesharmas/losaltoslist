@@ -282,5 +282,18 @@
   ],
   "home-alarm-system": [
     "security"
+  ],
+  "dentist": [
+    "tmj",
+    "tmj treatment",
+    "jaw pain treatment"
+  ],
+  "window-replacement": [
+    "windows and doors"
+  ],
+  "music-teacher": [
+    "hindustani music",
+    "indian music teacher",
+    "hindustani classical"
   ]
 }
