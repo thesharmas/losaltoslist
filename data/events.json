@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T05:15:23Z",
+  "generated_at": "2026-12-13T05:15:17Z",
   "groups": [
    "Los Altos neighborhood WhatsApp groups"
   ],
-  "upcoming_count": 7,
-  "promo_count": 16,
+  "upcoming_count": 6,
+  "promo_count": 15,
   "schema_version": 3
  },
  "events": [
@@ -82,24 +82,6 @@
    "from_image": true
   },
   {
-   "id": "evt_bd6187b22b41",
-   "title": "Los Altos Holiday Market",
-   "kind": "local",
-   "start_date": "2026-12-10",
-   "end_date": null,
-   "time": "4 PM - 8 PM",
-   "venue": null,
-   "city": "Los Altos",
-   "organizer": null,
-   "cost": null,
-   "url": "https://www.instagram.com/eliolivingco?evlk=N3ZveDAzb3ZvbHAx&utm_source=qr",
-   "recurrence": null,
-   "description": "Elioliving will be at the Los Altos Holiday market.",
-   "first_seen": "2026-12-10T20:30:10Z",
-   "last_seen": "2026-12-10T20:30:10Z",
-   "from_image": false
-  },
-  {
    "id": "evt_1b769ee81672",
    "title": "Holiday Pottery Sale",
    "kind": "local",
@@ -114,7 +96,7 @@
    "recurrence": null,
    "description": "You're invited to a holiday pottery sale by Maati Ceramics.",
    "first_seen": "2026-11-21T02:36:29Z",
-   "last_seen": "2026-12-11T21:16:24Z",
+   "last_seen": "2026-12-12T17:34:34Z",
    "from_image": true
   },
   {
@@ -286,16 +268,6 @@
    "first_seen": "2026-10-18T02:10:52Z",
    "last_seen": "2026-10-18T02:11:33Z",
    "expires": "2026-12-17"
-  },
-  {
-   "id": "prm_38ffd6a37b71",
-   "name": "Shruti Shloka Academy",
-   "what": "Beginner's Carnatic music classes",
-   "url": "www.shrutishlokaacademy.com",
-   "description": "Soumya offers beginner-level Carnatic music classes for kids and adults.",
-   "first_seen": "2026-09-19T18:55:42Z",
-   "last_seen": "2026-10-12T18:42:21Z",
-   "expires": "2026-12-11"
   }
  ]
 }
