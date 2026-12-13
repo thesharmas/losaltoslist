@@ -11425,6 +11425,31 @@
     "mention_count": 1
   },
   {
+    "id": "justicia-lab",
+    "category": "lawyer",
+    "categories": [
+      "lawyer"
+    ],
+    "name": "Justicia Lab",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": [
+        "https://www.justicialab.org/"
+      ]
+    },
+    "mentions": [
+      {
+        "quote": "If they haven’t gotten help please check this non profit out.  They have some resources for getting legal representation and some pointers for immigration justice ( https://www.justicialab.org/)",
+        "date": "2026-12-12",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "mention_count": 1
+  },
+  {
     "id": "kramer-radin",
     "category": "lawyer",
     "categories": [

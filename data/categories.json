@@ -80,6 +80,14 @@
     "last_activity": "2026-11-28"
   },
   {
+    "slug": "lawyer",
+    "name": "Lawyer",
+    "emoji": "⚖️",
+    "entry_count": 13,
+    "query_count": 19,
+    "last_activity": "2026-12-12"
+  },
+  {
     "slug": "electrician",
     "name": "Electrician",
     "emoji": "⚡",
@@ -104,20 +112,12 @@
     "last_activity": "2026-10-29"
   },
   {
-    "slug": "lawyer",
-    "name": "Lawyer",
-    "emoji": "⚖️",
-    "entry_count": 12,
-    "query_count": 18,
-    "last_activity": "2026-12-11"
-  },
-  {
     "slug": "interior-design",
     "name": "Interior Design",
     "emoji": "🛋️",
     "entry_count": 13,
-    "query_count": 13,
-    "last_activity": "2026-11-23"
+    "query_count": 14,
+    "last_activity": "2026-12-12"
   },
   {
     "slug": "restaurant",
