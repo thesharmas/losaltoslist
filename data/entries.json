@@ -6680,6 +6680,29 @@
     "mention_count": 1
   },
   {
+    "id": "dr-jayalakshmi-udayashankar",
+    "category": "doctor",
+    "categories": [
+      "doctor"
+    ],
+    "name": "Dr. Jayalakshmi Udayashankar",
+    "contact": {
+      "phones": [],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "Dr. Jayalakshmi Udayashankar at PAMF is good",
+        "date": "2026-12-13",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "mention_count": 1
+  },
+  {
     "id": "dr-jessica-wong",
     "category": "doctor",
     "categories": [
