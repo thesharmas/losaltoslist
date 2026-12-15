@@ -12889,6 +12889,31 @@
     "mention_count": 1
   },
   {
+    "id": "kuljeet",
+    "category": "nanny",
+    "categories": [
+      "nanny"
+    ],
+    "name": "Kuljeet",
+    "contact": {
+      "phones": [
+        "(669) 336-2906"
+      ],
+      "emails": [],
+      "websites": []
+    },
+    "mentions": [
+      {
+        "quote": "+1 (669) 336-2906\nKuljeet",
+        "date": "2026-12-14",
+        "type": "contact"
+      }
+    ],
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "mention_count": 1
+  },
+  {
     "id": "manjit-kaur",
     "category": "nanny",
     "categories": [
