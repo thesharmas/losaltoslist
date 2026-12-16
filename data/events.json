@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T05:15:12Z",
+  "generated_at": "2026-12-16T05:15:18Z",
   "groups": [
    "Los Altos neighborhood WhatsApp groups"
   ],
-  "upcoming_count": 4,
-  "promo_count": 15,
+  "upcoming_count": 3,
+  "promo_count": 16,
   "schema_version": 3
  },
  "events": [
@@ -46,24 +46,6 @@
    "from_image": true
   },
   {
-   "id": "evt_ee0775c972e4",
-   "title": "Let's Glow SF 2026",
-   "kind": "regional",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-13",
-   "time": null,
-   "venue": "Downtown San Francisco",
-   "city": "San Francisco",
-   "organizer": "Downtown SF Partnership",
-   "cost": "Free",
-   "url": "https://downtownsf.org/things-to-do/lets-glow-sf",
-   "recurrence": null,
-   "description": "Let's Glow SF 2026 features art projections across Downtown San Francisco.",
-   "first_seen": "2026-11-19T20:45:43Z",
-   "last_seen": "2026-11-19T20:45:43Z",
-   "from_image": false
-  },
-  {
    "id": "evt_bca4f497d3e1",
    "title": "SOLAH Monthly Meeting",
    "kind": "local",
@@ -83,6 +65,16 @@
   }
  ],
  "promos": [
+  {
+   "id": "prm_a7eb69500011",
+   "name": "Gujarati Story Book",
+   "what": "book for learning Gujarati",
+   "url": "https://a.co/d/0ir1qAWL",
+   "description": "A book published for the next generation to learn Gujarati and includes a non-Gujarati story in English.",
+   "first_seen": "2026-12-16T04:20:15Z",
+   "last_seen": "2026-12-16T04:20:15Z",
+   "expires": "2027-02-14"
+  },
   {
    "id": "prm_04a576fff527",
    "name": "Pia Ka Ghar",
