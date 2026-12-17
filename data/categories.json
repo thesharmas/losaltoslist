@@ -136,6 +136,14 @@
     "last_activity": "2026-09-19"
   },
   {
+    "slug": "cook",
+    "name": "Cook",
+    "emoji": "👨‍🍳",
+    "entry_count": 8,
+    "query_count": 14,
+    "last_activity": "2026-12-17"
+  },
+  {
     "slug": "photographer",
     "name": "Photographer",
     "emoji": "📷",
@@ -150,14 +158,6 @@
     "entry_count": 11,
     "query_count": 8,
     "last_activity": "2026-08-22"
-  },
-  {
-    "slug": "cook",
-    "name": "Cook",
-    "emoji": "👨‍🍳",
-    "entry_count": 8,
-    "query_count": 13,
-    "last_activity": "2026-12-09"
   },
   {
     "slug": "dentist",
