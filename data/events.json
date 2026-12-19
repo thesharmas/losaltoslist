@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T05:15:18Z",
+  "generated_at": "2026-12-19T05:15:07Z",
   "groups": [
    "Los Altos neighborhood WhatsApp groups"
   ],
   "upcoming_count": 3,
-  "promo_count": 16,
+  "promo_count": 15,
   "schema_version": 3
  },
  "events": [
@@ -214,16 +214,6 @@
    "first_seen": "2026-10-22T18:56:21Z",
    "last_seen": "2026-10-22T18:56:21Z",
    "expires": "2026-12-21"
-  },
-  {
-   "id": "prm_e921e246677a",
-   "name": "Bombay Glow Beauty Salon",
-   "what": "beauty services",
-   "url": "www.BombayGlowBeautySalon.com",
-   "description": "Bombay Glow Beauty Salon recently opened across from Mancini offering excellent service including Mehndi for Karvachauth, makeup, hair, and threading.",
-   "first_seen": "2026-10-18T02:10:52Z",
-   "last_seen": "2026-10-18T02:11:33Z",
-   "expires": "2026-12-17"
   }
  ]
 }
